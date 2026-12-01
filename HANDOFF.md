@@ -367,3 +367,12 @@ Tests 16/16. Traces `v13-*`.
 - `README.md` écrit à partir du texte validé par l'utilisateur, avec deux précisions acceptées : « la part de pursue augmente » (sans chiffre, mesure antérieure au réentraînement) et les contrôles Maj (Vive) / E (si le pouvoir est choisi).
 - Sans espaces réservés, à la demande de l'utilisateur : les liens GitHub Pages et YouTube seront ajoutés après la mise en ligne.
 - `AGENTS.md` règle 7 : README court, validé par l'étudiant avant écriture.
+
+## 2026-12-01 — Vidéo d'une minute + bug du logo
+
+- **Bug trouvé en filmant** : `buildLogo()` utilisait `g.uiW` / `g.uiH` au lieu de `g.width` / `g.height`. C'était un effet du remplacement width → uiW lors de l'adaptation de l'interface : le logo en particules ne s'affichait plus du tout sur l'écran titre. Corrigé (428 particules). Aucune autre occurrence de `.uiW` / `.uiH` sur un objet.
+- **Vidéo** : `../lueur-video-1min.mp4`, hors du dépôt (45 Mo, 1280 × 720, 30 images/s, 60 s, sans son).
+  - Filmée image par image en headless : `millis()` est remplacé par une horloge simulée, deux étapes de simulation par image, la souris est pilotée par script, et les légendes sont en HTML ajouté par-dessus la page (pas dans le jeu).
+  - Scènes : titre → préparation (3 héros) → jeu (vague 3, Aguerries) → debug + cerveau → entraînement accéléré → Cauchemar (Braise, caméra cinéma, cœur des ténèbres) → la Reine (Vive) → kill-cam → carte de fin avec le lien GitHub Pages.
+  - Le script est dans le dossier temporaire de la session (`pup/record-trailer.mjs`). Il n'est pas dans le dépôt.
+- Tests 16/16.

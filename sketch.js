@@ -1221,17 +1221,17 @@ function buildLogo() {
   g.textStyle(BOLD);
   g.textSize(size);
   g.textAlign(CENTER, CENTER);
-  g.text('LUEUR', g.uiW / 2, g.uiH / 2);
+  g.text('LUEUR', g.width / 2, g.height / 2);
   g.loadPixels();
 
-  let left = (uiW - g.uiW) / 2;
-  let top = (uiH * 0.2) - (g.uiH / 2);
+  let left = (uiW - g.width) / 2;
+  let top = (uiH * 0.2) - (g.height / 2);
   let gap = Math.max(5, Math.round(size / 22));
   logo = [];
 
-  for (let y = 0; y < g.uiH; y += gap) {
-    for (let x = 0; x < g.uiW; x += gap) {
-      if (g.pixels[((y * g.uiW) + x) * 4] > 128) {
+  for (let y = 0; y < g.height; y += gap) {
+    for (let x = 0; x < g.width; x += gap) {
+      if (g.pixels[((y * g.width) + x) * 4] > 128) {
         logo.push(new LogoParticle(random(uiW), random(uiH), left + x, top + y));
       }
     }
