@@ -8,17 +8,17 @@ LUEUR est un jeu p5.js où les ennemis se déplacent uniquement grâce aux **ste
 
 Dans un univers sombre, je dois récupérer des cristaux, esquiver les ombres et les éblouir avec mon flash.
 
-Chaque ombre possède un réseau de neurones (14 capteurs → 10 neurones → 7 sorties) qui ajuste les poids de ses comportements : `pursue`, `seek`, `arrive`, `separate`, `wander`, `flee` et sa vitesse.
+Chaque ombre possède un réseau de neurones (14 capteurs → 10 neurones → 7 sorties) qui ajuste les poids de ses comportements : pursue, seek, arrive, separate, wander, flee et sa vitesse.
 
 À chaque fin de vague, les meilleures ombres évoluent grâce à la sélection, l'élitisme, le croisement et la mutation. Elles apprennent ainsi à s'adapter à ma façon de jouer, et leurs générations sont sauvegardées dans le navigateur.
 
-Autres comportements utilisés : `align`, `cohesion`, `followLeader`, `evade`, `avoid`, `boundaries` et `matchVelocity`.
+Autres comportements utilisés : align, cohesion, followLeader, evade, avoid, boundaries et matchVelocity.
 
 ## À découvrir
 
 - **Jouer quelques vagues** pour observer l'évolution des ombres.
 - **D** : visualiser les vecteurs et les poids des comportements, ainsi que le réseau de neurones en direct.
-- **T** : accélérer l'entraînement et observer l'évolution des générations, notamment la part de `pursue` qui augmente au fil des générations.
+- **T** : accélérer l'entraînement et observer l'évolution des générations, notamment la part de pursue qui augmente au fil des générations.
 - **Vague 5** : affronter la Reine des ombres, avec ses charges, ondes d'obscurité et larves.
 
 ## Difficultés rencontrées
