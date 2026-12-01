@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUEUR — ils apprennent</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="controlPanel.css">
+
+    <!-- 1. Bibliothèque -->
+    <script src="libraries/p5.min.js"></script>
+
+    <!-- 2. Classe de base : Vehicle (catalogue de Reynolds du cours) -->
+    <script src="vehicle.js"></script>
+    <script src="obstacle.js"></script>
+    <script src="viewCamera.js"></script>
+
+    <!-- 3. Pas des entités (pas des Vehicle) : cerveau, évolution, sauvegarde,
+         conteneur de simulation, interface, son -->
+    <script src="neuralNetwork.js"></script>
+    <script src="geneticAlgorithm.js"></script>
+    <script src="brainStore.js"></script>
+    <script src="progressChart.js"></script>
+    <script src="controlPanel.js"></script>
+    <script src="soundEngine.js"></script>
+    <script src="brainView.js"></script>
+    <script src="menuButton.js"></script>
+    <script src="upgradeCard.js"></script>
+    <script src="heroCard.js"></script>
+    <script src="postFx.js"></script>
+    <script src="pretrainedBrains.js"></script>
+
+    <!-- 4. Entités du jeu : toutes des sous-classes de Vehicle (parent avant enfant) -->
+    <script src="rock.js"></script>
+    <script src="player.js"></script>
+    <script src="botPlayer.js"></script>
+    <script src="scout.js"></script>
+    <script src="guardian.js"></script>
+    <script src="shade.js"></script>
+    <script src="swarmShade.js"></script>
+    <script src="colossus.js"></script>
+    <script src="queenShade.js"></script>
+    <script src="minionShade.js"></script>
+    <script src="species.js"></script>
+    <script src="upgrades.js"></script>
+    <script src="biomes.js"></script>
+    <script src="crystal.js"></script>
+    <script src="mote.js"></script>
+    <script src="flashWave.js"></script>
+    <script src="spark.js"></script>
+    <script src="ember.js"></script>
+    <script src="tentacleSegment.js"></script>
+    <script src="logoParticle.js"></script>
+    <script src="rift.js"></script>
+    <script src="smokePuff.js"></script>
+    <script src="crystalShard.js"></script>
+    <script src="decoy.js"></script>
+    <script src="darkWave.js"></script>
+    <script src="brazier.js"></script>
+    <script src="floatingText.js"></script>
+
+    <!-- 5. Arène (utilise les entités), puis le sketch en dernier -->
+    <script src="arena.js"></script>
+    <script src="sketch.js"></script>
+  </head>
+  <body>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+/* common/controlPanel.css — style du panneau de réglages partagé (ControlPanel). */
+/* À charger avec : <link rel="stylesheet" href="../common/controlPanel.css"> */
+
+/* Panneau de réglages : bandeau semi-transparent en haut, repliable */
+.control-panel {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(980px, calc(100% - 32px));
+  z-index: 10;
+  color: #f0f0f0;
+  font: 13px system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: rgba(15, 15, 25, 0.55);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+}
+
+.control-panel summary {
+  cursor: pointer;
+  padding: 8px 14px;
+  font-weight: 600;
+  user-select: none;
+}
+
+.control-panel-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  padding: 0 14px 12px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.control-section {
+  flex: 1 1 300px;
+}
+
+.control-section h3 {
+  margin: 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.control-row {
+  display: grid;
+  grid-template-columns: 10em 1fr 3.5em;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+}
+
+.control-row input[type='range'] {
+  width: 100%;
+  margin: 0;
+}
+
+.control-select {
+  grid-template-columns: 10em 1fr;
+}
+
+.control-select select {
+  padding: 3px 6px;
+  color: #f0f0f0;
+  font: inherit;
+  background: #2a2a38;
+  border: 1px solid #55556a;
+  border-radius: 4px;
+}
+
+.control-select option {
+  color: #111;
+}
+
+.control-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.control-input {
+  padding: 3px 6px;
+  color: #f0f0f0;
+  font: inherit;
+  background: #2a2a38;
+  border: 1px solid #55556a;
+  border-radius: 4px;
+}
+
+.control-button {
+  margin: 6px 0;
+  padding: 4px 12px;
+  color: #f0f0f0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  background: #2a2a38;
+  border: 1px solid #55556a;
+  border-radius: 4px;
+}
+
+.control-button:hover {
+  background: #3a3a4e;
+}
+
+.control-checkbox {
+  margin: 6px 0;
+}
+
+.control-checkbox label {
+  cursor: pointer;
+}

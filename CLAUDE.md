@@ -1,0 +1,5 @@
+# CLAUDE.md
+
+@AGENTS.md
+@SPECIFICATION.md
+@HANDOFF.md
